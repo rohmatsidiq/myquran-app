@@ -1,14 +1,20 @@
-@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Lateef:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap");
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: "LPMQMushaf";
+  src: url("/fonts/LPMQ.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 .font-arab {
-  font-family:
-    "Scheherazade New", "Lateef", "Amiri", "Noto Naskh Arabic",
-    "Noto Sans Arabic", serif;
-  line-height: 2.4 !important;
+  font-family: "LPMQMushaf", "Scheherazade New", "Amiri", serif;
+  line-height: 2.2 !important;
 }
 
 .bg-image {
