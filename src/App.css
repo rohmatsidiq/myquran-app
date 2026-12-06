@@ -3,8 +3,8 @@
 @tailwind utilities;
 
 .font-arab {
-  font-family: "Amiri", serif;
-  line-height: 2 !important;
+  font-family: "Amiri", "Scheherazade New", "Noto Naskh Arabic", serif;
+  line-height: 2.5 !important;
 }
 
 .bg-image {

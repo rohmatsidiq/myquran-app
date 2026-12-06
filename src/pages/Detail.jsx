@@ -420,9 +420,6 @@ export default function Detail() {
           background: #fed7aa;
           border-radius: 10px;
         }
-        .font-arab {
-          font-family: "Amiri", serif;
-        }
       `}</style>
     </div>
   );
