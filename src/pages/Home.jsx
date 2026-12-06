@@ -221,7 +221,7 @@ export default function Home() {
   };
 
   return (
-    <div className="animate-in fade-in slide-in-from-bottom-4 duration-1000 px-4 pb-12 max-w-4xl mx-auto">
+    <div className="animate-in fade-in slide-in-from-bottom-4 duration-1000 px-4 pb-10 max-w-4xl mx-auto">
       {/* BANNER INSTALASI PWA */}
       {showInstallBanner && (
         <div className="mt-4 animate-in slide-in-from-top-10 duration-500">
@@ -466,10 +466,18 @@ export default function Home() {
       </div>
 
       {/* FOOTER */}
-      <div className="mt-12 text-center">
+      <div className="mt-12 mb-6 text-center space-y-2">
         <p className="text-[9px] text-gray-300 font-black uppercase tracking-[0.8em]">
           MyQur'an App
         </p>
+        <div>
+          <Link
+            to="/tentang"
+            className="text-xs font-bold text-gray-400 hover:text-orange-500 transition-colors"
+          >
+            Tentang Aplikasi
+          </Link>
+        </div>
       </div>
 
       <NavMobile />

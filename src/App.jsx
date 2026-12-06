@@ -15,6 +15,7 @@ import AdminUsers from "./pages/AdminUsers";
 import PushNotificationManager from "./components/PushNotificationManager";
 import PageView from "./pages/PageView";
 import Dzikir from "./pages/Dzikr";
+import Tentang from "./pages/Tentang";
 
 function App() {
   return (
@@ -37,6 +38,7 @@ function App() {
           <Route path="/settings" element={<Settings />} />
           <Route path="/users" element={<AdminUsers />} />
           <Route path="/dzikr" element={<Dzikir />} />
+          <Route path="/tentang" element={<Tentang />} />
           <Route path="/surat/:nomor/page/:halaman" element={<PageView />} />
         </Route>
       </Routes>
