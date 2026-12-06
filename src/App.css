@@ -1,10 +1,20 @@
+@import url("https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;700&family=Scheherazade+New:wght@400;700&display=swap");
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+/* Opsional: aktifkan jika file font mushaf sudah ditaruh di public/fonts/ */
+@font-face {
+  font-family: "UthmanicHafs";
+  src: url("/fonts/KFGQPC_Uthmanic_Script_HAFS.ttf") format("truetype");
+  font-display: swap;
+}
+
 .font-arab {
-  font-family: "Amiri", "Scheherazade New", "Noto Naskh Arabic", serif;
-  line-height: 2.5 !important;
+  font-family:
+    "UthmanicHafs", "Scheherazade New", "Amiri", "Noto Naskh Arabic", serif;
+  line-height: 2.8 !important;
 }
 
 .bg-image {
